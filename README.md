@@ -36,7 +36,7 @@ To run the project locally:
 
 ## 🌐 Live Demo
 
-Coming soon!
+https://solar-system-explorer-sage.vercel.app
 
 ## 📸 Preview
 
