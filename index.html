@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Solar System Explorer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="scene"></canvas>
+<div id="loading">LOADING COSMOS…</div>
+
+<nav>
+  <div class="brand"><i></i><span>SOLAR SYSTEM <b>EXPLORER</b></span></div>
+  <div class="chips glass" id="chips" role="tablist" aria-label="Planets"></div>
+</nav>
+
+<aside id="info" class="glass" aria-live="polite">
+  <button id="close" aria-label="Close panel">&times;</button>
+  <div class="tag" id="i-tag">Planet</div>
+  <h2 id="i-name">—</h2>
+  <p id="i-desc"></p>
+  <div class="stats">
+    <div class="stat"><span>Diameter</span><b id="i-dia"></b></div>
+    <div class="stat"><span>Distance from Sun</span><b id="i-dist"></b></div>
+    <div class="stat"><span>Avg. Temperature</span><b id="i-temp"></b></div>
+  </div>
+</aside>
+
+<div id="hint">Drag to rotate · Scroll to zoom · Click a planet</div>
+
+<div id="bar" class="glass">
+  <button class="btn" id="pause">Pause</button>
+  <label class="speed">Speed
+    <input type="range" id="speed" min="0" max="5" step="0.1" value="1" aria-label="Orbit speed">
+    <output id="speedOut">×1.0</output>
+  </label>
+  <button class="btn" id="reset">Reset Camera</button>
+</div>
+
+<section id="intro">
+  <small>Interactive 3D Atlas</small>
+  <h1>Explore Our<br>Cosmic Neighborhood.</h1>
+  <p>Eight worlds, one star. Drag, zoom and click any planet to travel there.</p>
+  <button class="btn" id="begin">Begin Exploration</button>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
